@@ -8,5 +8,5 @@ The initial mirror was set up by creating a new repository on GitHub (https://gi
 
 To update, go into the local Git repository and do
 
-    git fetch
+    git fetch # This will pull from Mercurial
     git push mirror master
